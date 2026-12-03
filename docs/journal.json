@@ -4148,5 +4148,26 @@
   "result": null,
   "profit": null,
   "elo_agree": null
+ },
+ {
+  "id": "basketball_nba|3501807d08043d51846c1b0560635af4|Chicago Bulls",
+  "sport": "NBA",
+  "sport_key": "basketball_nba",
+  "event_id": "3501807d08043d51846c1b0560635af4",
+  "start": "2026-12-04T01:10:00Z",
+  "home": "Chicago Bulls",
+  "away": "Cleveland Cavaliers",
+  "outcome": "Chicago Bulls",
+  "label": "Victoire Chicago Bulls",
+  "odds": 2.59,
+  "book": "1xBet",
+  "prob": 0.3964,
+  "edge": 0.0268,
+  "stake": 0.0042,
+  "added": "2026-12-03",
+  "status": "en attente",
+  "result": null,
+  "profit": null,
+  "elo_agree": null
  }
 ]

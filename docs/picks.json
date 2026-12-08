@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "date": "2026-12-09",
+  "league": "SP2",
+  "home": "Andorra",
+  "away": "Mallorca",
+  "market": "H",
+  "label": "Victoire domicile",
+  "odds": 2.88,
+  "prob": 0.3776376947819563,
+  "fair": 2.6480407380343443,
+  "edge": 0.08759656097203417,
+  "stake": 0.011648478852664118,
+  "book": "Paddy Power",
+  "model_prob": 0.28185452233970115,
+  "avg_odds": 2.43,
+  "market_draw": 0.2849874528944577,
+  "elo_prob": 0.3528728019106035,
+  "elo_agree": false
+ }
+]

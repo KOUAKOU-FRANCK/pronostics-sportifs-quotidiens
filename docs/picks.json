@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "date": "2026-12-13",
+  "league": "I1",
+  "home": "Lazio",
+  "away": "Roma",
+  "market": "H",
+  "label": "Victoire domicile",
+  "odds": 3.755,
+  "prob": 0.2729358836938964,
+  "fair": 3.6638641517783057,
+  "edge": 0.024874243270580854,
+  "stake": 0.0022571908593993517,
+  "book": "Betfair Exchange",
+  "model_prob": 0.30637514130725974,
+  "avg_odds": 3.44,
+  "market_draw": 0.26226241338184453,
+  "elo_prob": 0.36286703659484465,
+  "elo_agree": true
+ }
+]

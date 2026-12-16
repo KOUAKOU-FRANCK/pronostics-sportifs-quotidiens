@@ -4917,9 +4917,9 @@
   "edge": 0.0202,
   "stake": 0.002,
   "added": "2026-12-14",
-  "status": "en attente",
-  "result": null,
-  "profit": null,
+  "status": "perdu",
+  "result": "134-103",
+  "profit": -1.0,
   "elo_agree": null
  },
  {
@@ -4938,9 +4938,9 @@
   "edge": 0.0451,
   "stake": 0.004,
   "added": "2026-12-14",
-  "status": "en attente",
-  "result": null,
-  "profit": null,
+  "status": "perdu",
+  "result": "75-65",
+  "profit": -1.0,
   "elo_agree": null
  },
  {
@@ -4980,9 +4980,9 @@
   "edge": 0.0372,
   "stake": 0.0038,
   "added": "2026-12-14",
-  "status": "en attente",
-  "result": null,
-  "profit": null,
+  "status": "perdu",
+  "result": "27-9",
+  "profit": -1.0,
   "elo_agree": null
  }
 ]

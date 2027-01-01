@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "date": "2027-01-02",
+  "league": "F1",
+  "home": "Troyes",
+  "away": "Rennes",
+  "market": "H",
+  "label": "Victoire domicile",
+  "odds": 3.75,
+  "prob": 0.27287611424413316,
+  "fair": 3.6646666666666667,
+  "edge": 0.0232854284154993,
+  "stake": 0.0021168571286817543,
+  "book": "Bet365",
+  "model_prob": 0.29408750880091156,
+  "avg_odds": 3.43,
+  "market_draw": 0.2495906858286338,
+  "elo_prob": 0.28921444084971754,
+  "elo_agree": true
+ },
+ {
+  "date": "2027-01-02",
+  "league": "SP1",
+  "home": "Espanol",
+  "away": "Barcelona",
+  "market": "U25",
+  "label": "Moins de 2,5 buts",
+  "odds": 4.04,
+  "prob": 0.2555780933062881,
+  "fair": 3.9126984126984117,
+  "edge": 0.032535496957403875,
+  "stake": 0.0026756165261022924,
+  "book": "Betfair Exchange",
+  "model_prob": 0.38127873042024174,
+  "avg_odds": 3.67,
+  "market_draw": 0.11814637253992766
+ }
+]
